@@ -4,9 +4,9 @@ I like finding the smallest example that breaks a reasonable assumption. In a ro
 
 ### Selected work
 
-**[Dhoop](https://github.com/staticdreamio/Dhoop)** · [Replay two walks](https://staticdreamio.github.io/Dhoop/#walk=9-8-48-2-sunny-replay) · [Routing algorithm](https://github.com/staticdreamio/Dhoop/blob/main/docs/METHOD.md)
+**[Dhoop](https://github.com/staticdreamio/Dhoop)** · [Compare two walks](https://staticdreamio.github.io/Dhoop/#walk=9-8-48-1-sunny) · [Routing algorithm](https://github.com/staticdreamio/Dhoop/blob/main/docs/METHOD.md)
 
-Dhoop caps the detour and minimizes distance in shade. In the noon example, walking **4 seconds longer** gives you an estimated **2 minutes 59 seconds more sun**.
+Dhoop caps the detour and minimizes distance in shade. For the noon walk, the planner estimates **2 minutes and 59 seconds more sunlight** for just **4 extra seconds of walking**.
 
 **[Anvaya](https://github.com/staticdreamio/Anvaya)** · [Architecture](https://github.com/staticdreamio/Anvaya/blob/main/docs/ARCHITECTURE.md)
 
