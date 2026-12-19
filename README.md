@@ -1,21 +1,27 @@
-<img src="./skyline.svg" alt="staticdream — a city under a crescent moon" width="100%">
+<img width="100%" src="./skyline.svg" alt="staticdream — a city under a crescent moon">
 
-I like finding the smallest example that breaks a reasonable assumption. In a route planner, for instance, asking for the most sunlight can send you walking in circles.
+<h3 align="center">Skills &amp; Tools</h3>
 
-### Selected work
+<p align="center">
+  <img width="86%" src="./assets/stack.svg" alt="C++, Python, FastAPI, PostgreSQL, TypeScript, React, Java, Docker and Git">
+</p>
 
-**[Dhoop](https://github.com/staticdreamio/Dhoop)** · [Compare two walks](https://staticdreamio.github.io/Dhoop/#walk=9-8-48-1-sunny) · [Routing algorithm](https://github.com/staticdreamio/Dhoop/blob/main/docs/METHOD.md)
+<p align="center">
+  <img width="480" src="https://streak-stats.demolab.com/?user=staticdreamio&amp;background=10182F&amp;border=354975&amp;stroke=354975&amp;ring=8BACFF&amp;fire=FFC966&amp;currStreakNum=F7F4E8&amp;sideNums=F7F4E8&amp;currStreakLabel=89F4CD&amp;sideLabels=B2C9FF&amp;dates=ABC0E8&amp;border_radius=14" alt="GitHub contributions, current streak and longest streak for staticdreamio">
+</p>
 
-Dhoop caps the detour and minimizes distance in shade. For the noon walk, the planner estimates **2 minutes and 59 seconds more sunlight** for just **4 extra seconds of walking**.
+<h3 align="center">Selected work</h3>
 
-**[Anvaya](https://github.com/staticdreamio/Anvaya)** · [Architecture](https://github.com/staticdreamio/Anvaya/blob/main/docs/ARCHITECTURE.md)
+<p align="center">
+  <a href="https://github.com/staticdreamio/Anvaya"><img width="32%" src="./assets/anvaya.svg" alt="Anvaya — replay incidents across firewall, VPN and SSH logs"></a>
+  <a href="https://github.com/namanhere23/Abhyudaya"><img width="32%" src="./assets/abhyudaya.svg" alt="Abhyudaya — track athlete progress and training attendance offline"></a>
+  <a href="https://github.com/staticdreamio/Dhoop"><img width="32%" src="./assets/dhoop.svg" alt="Dhoop — compare walking routes by time in the sun"></a>
+</p>
 
-A FastAPI service combines firewall, VPN and SSH logs into one timeline. You can replay an incident and trace each event back to the original log entry.
+<p align="center">
+  <a href="https://github.com/staticdreamio/Anvaya/blob/main/docs/ARCHITECTURE.md">Anvaya architecture</a> &nbsp; · &nbsp;
+  <a href="https://github.com/namanhere23/Abhyudaya/blob/main/docs/methodology.md">Abhyudaya scoring</a> &nbsp; · &nbsp;
+  <a href="https://staticdreamio.github.io/Dhoop/#walk=9-8-48-1-sunny">Try Dhoop</a>
+</p>
 
-**[BellShift](https://github.com/staticdreamio/Bellshift)** · [Solver](https://github.com/staticdreamio/Bellshift/blob/main/backend/solver.py) · [Independent verifier](https://github.com/staticdreamio/Bellshift/blob/main/backend/verify.py)
-
-When the first bell moves but the last bus doesn't, which lessons need to change? The default example checks **9,216 timetable pairs** and finds a solution by swapping just two lessons.
-
-### Team projects
-
-I also worked on [AgentsSwarm](https://github.com/Adi-3108/AgentsSwarm), where people review AI agents' proposed actions, and [Abhyudaya](https://github.com/namanhere23/Abhyudaya), where coaches track attendance and athlete progress offline.
+<img width="100%" src="./assets/trail.svg" alt="Pixel map of public GitHub contributions from 14 December 2025 through 19 December 2026">
